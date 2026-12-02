@@ -1,6 +1,6 @@
 # zig-stb-image
 
-Ported from stb_image 2.30 (`a7d4c21`) · Zig 0.17.0 · [status](STATUS.md)
+Ported from stb_image 2.30 (`a7d4c21`) · Zig 0.17.1 · [status](STATUS.md)
 
 This port is not affiliated with or reviewed by the original authors. Its
 code was written with AI assistance for Farhollow Games, and is only machine
@@ -37,10 +37,10 @@ The original is listed under [References](#references).
 ## Install
 
 ```sh
-zig fetch --save git+https://github.com/farhollowgames/zig-stb-image#main
+zig fetch --save git+https://github.com/farhollowgames/zig-stb-image#v0.1.3
 ```
 
-There is no release yet; this fetches `main`. The package needs Zig 0.17.0.
+`v0.1.3` is the latest release. The package needs Zig 0.17.1.
 
 In `build.zig`:
 
